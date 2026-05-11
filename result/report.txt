@@ -1,0 +1,30 @@
+TSP Attention Model Analysis Report
+========================================
+Number of nodes: 50
+Random data: True
+Model: C:\attention-learn-to-route\pretrained\tsp_50\epoch-99.pt
+Device: cpu
+Best algorithm: Attention Model
+Total distance: 5.761961
+Distance before 2-opt: 5.761961
+Distance after 2-opt: 5.761961
+Improvement (%): 0.0000
+2-opt improvements count: 0
+
+Distances:
+- Random: 23.678833
+- Greedy / Nearest Neighbor: 6.893286
+- Attention Model: 5.761961
+- Attention + 2-opt: 5.761961
+
+Runtimes (ms):
+- Random: 0.2342
+- Greedy / Nearest Neighbor: 4.0575
+- Attention Model: 26.8530
+- Attention + 2-opt: 37.3189
+
+Route before 2-opt:
+40 -> 8 -> 6 -> 20 -> 23 -> 33 -> 11 -> 49 -> 32 -> 13 -> 44 -> 26 -> 31 -> 42 -> 43 -> 30 -> 36 -> 41 -> 4 -> 37 -> 0 -> 5 -> 35 -> 18 -> 46 -> 25 -> 22 -> 16 -> 34 -> 2 -> 27 -> 17 -> 3 -> 29 -> 10 -> 15 -> 9 -> 14 -> 47 -> 48 -> 39 -> 12 -> 28 -> 7 -> 38 -> 19 -> 24 -> 21 -> 45 -> 1 -> 40
+
+Route after 2-opt:
+40 -> 8 -> 6 -> 20 -> 23 -> 33 -> 11 -> 49 -> 32 -> 13 -> 44 -> 26 -> 31 -> 42 -> 43 -> 30 -> 36 -> 41 -> 4 -> 37 -> 0 -> 5 -> 35 -> 18 -> 46 -> 25 -> 22 -> 16 -> 34 -> 2 -> 27 -> 17 -> 3 -> 29 -> 10 -> 15 -> 9 -> 14 -> 47 -> 48 -> 39 -> 12 -> 28 -> 7 -> 38 -> 19 -> 24 -> 21 -> 45 -> 1 -> 40

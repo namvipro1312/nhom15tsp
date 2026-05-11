@@ -1,0 +1,5 @@
+algorithm,distance,runtime_ms,num_nodes,best_algorithm,distance_before_2opt,distance_after_2opt,improvement_pct,two_opt_improvement_count
+Random,23.678833,0.2342,50,Attention Model,5.761961,5.761961,0.0000,0
+Greedy / Nearest Neighbor,6.893286,4.0575,50,Attention Model,5.761961,5.761961,0.0000,0
+Attention Model,5.761961,26.8530,50,Attention Model,5.761961,5.761961,0.0000,0
+Attention + 2-opt,5.761961,37.3189,50,Attention Model,5.761961,5.761961,0.0000,0
